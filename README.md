@@ -2134,6 +2134,7 @@ _Highest uptime across at least 7 daily reachability checks (ties broken by resp
 | [IBANforge](https://ibanforge.com/docs) | IBAN checks and sourced bank/BIC references; free format checks and a keyless validation trial | apiKey | Yes | ✅ |
 | [IEX](https://iextrading.com/developer/) | Free Stocks and Market Data. | apiKey | Yes | ✅ |
 | [IG](https://labs.ig.com/gettingstarted) | Spreadbetting and CFD Market Data | apiKey | Yes | ✅ |
+| [IMBA Wallet Agent API](https://api-docs.imbawallet.com) | Ed25519 REST API & OpenAPI 3.0.3 for USDT-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20K gift cards & KYT | apiKey | Yes | ✅ |
 | [India GST HSN & SAC](https://gst-hsn-sac-api.vercel.app/docs) | Indian GST HSN and SAC classification code lookup and search | none | Yes | ✅ |
 | [Indian Bank Data API](https://github.com/kaustubhk24/Indian-Banks-Data) | All Banks IFSC Code data,Search by IFSc or other details | none | Yes | ✅ |
 | [Indian Mutual Fund](https://www.mfapi.in/) | Get complete history of India Mutual Funds Data | none | Yes | ✅ |
