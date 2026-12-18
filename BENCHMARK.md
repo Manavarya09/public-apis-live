@@ -1,6 +1,6 @@
 # Benchmark
 
-_Measured 2026-12-17 from the live, reachability-verified dataset. Regenerated daily._
+_Measured 2026-12-18 from the live, reachability-verified dataset. Regenerated daily._
 
 How the major public-API lists actually hold up once **every link is checked**.
 Working = the server responded; dead = DNS/connection failure, 5xx, or 404; unknown = timeout.
@@ -10,8 +10,8 @@ not hand-curated.
 
 | Source | APIs | ✅ working | ❌ dead | ❔ unknown | working rate | dead rate |
 |---|---|---|---|---|---|---|
-| public-apis-live (merged, deduped) | 5555 | 4038 | 334 | 1183 | 72.7% | 6% |
-| APIs.guru | 2069 | 1246 | 179 | 644 | 60.2% | 8.7% |
+| public-apis-live (merged, deduped) | 5555 | 4037 | 330 | 1188 | 72.7% | 5.9% |
+| APIs.guru | 2069 | 1242 | 178 | 649 | 60% | 8.6% |
 | n0shake/Public-APIs | 480 | 351 | 27 | 102 | 73.1% | 5.6% |
-| public-api-lists/public-api-lists | 837 | 691 | 28 | 118 | 82.6% | 3.3% |
-| public-apis/public-apis | 2799 | 2274 | 115 | 410 | 81.2% | 4.1% |
+| public-api-lists/public-api-lists | 837 | 693 | 29 | 115 | 82.8% | 3.5% |
+| public-apis/public-apis | 2799 | 2275 | 110 | 414 | 81.3% | 3.9% |
