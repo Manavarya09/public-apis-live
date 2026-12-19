@@ -109852,5 +109852,27 @@
     "lastChecked": "2026-12-18T18:40:31.533Z",
     "checks": 30,
     "uptimePct": 100
+  },
+  {
+    "id": "strongtoweronline-com",
+    "name": "Strong Tower Consulting Freight API",
+    "description": "Free zero-auth OpenAPI 3.1 freight engineering API & MCP server (USDOT/MC safety, carrier fraud audit, Class 7/8 VIN recalls, EIA diesel FSC, ANSI X12 EDI, LTL density)",
+    "category": "Transportation",
+    "url": "https://strongtoweronline.com/openapi.json",
+    "auth": "none",
+    "https": true,
+    "cors": "yes",
+    "sourceRepos": [
+      "public-apis/public-apis",
+      "public-api-lists/public-api-lists",
+      "n0shake/Public-APIs"
+    ],
+    "status": "alive",
+    "httpCode": 200,
+    "responseMs": 1039,
+    "lastChecked": "2026-12-18T18:40:31.533Z",
+    "returnsData": false,
+    "checks": 30,
+    "uptimePct": 96.7
   }
 ]
