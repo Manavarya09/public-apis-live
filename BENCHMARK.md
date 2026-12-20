@@ -10,8 +10,8 @@ not hand-curated.
 
 | Source | APIs | ✅ working | ❌ dead | ❔ unknown | working rate | dead rate |
 |---|---|---|---|---|---|---|
-| public-apis-live (merged, deduped) | 5587 | 4044 | 335 | 1208 | 72.4% | 6% |
-| APIs.guru | 2069 | 1244 | 178 | 647 | 60.1% | 8.6% |
-| n0shake/Public-APIs | 480 | 351 | 28 | 101 | 73.1% | 5.8% |
-| public-api-lists/public-api-lists | 837 | 689 | 28 | 120 | 82.3% | 3.3% |
-| public-apis/public-apis | 2831 | 2283 | 115 | 433 | 80.6% | 4.1% |
+| public-apis-live (merged, deduped) | 5587 | 4056 | 338 | 1193 | 72.6% | 6% |
+| APIs.guru | 2069 | 1247 | 180 | 642 | 60.3% | 8.7% |
+| n0shake/Public-APIs | 480 | 351 | 27 | 102 | 73.1% | 5.6% |
+| public-api-lists/public-api-lists | 837 | 690 | 29 | 118 | 82.4% | 3.5% |
+| public-apis/public-apis | 2831 | 2291 | 116 | 424 | 80.9% | 4.1% |
