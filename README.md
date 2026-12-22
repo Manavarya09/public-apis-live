@@ -4711,6 +4711,7 @@ _Highest uptime across at least 7 daily reachability checks (ties broken by resp
 | [SSCC Pro Vision](https://pormenores.net/sscc/sscc-api-guide.html) | GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction | none | Yes | ✅ |
 | [Stadiq](https://stadiq.app/developers) | Road works, transit disruptions and air quality for Antwerp and Flanders | apiKey | Yes | ✅ |
 | [Strait of Hormuz Ship Monitor](https://hormuz.data-tracking.net/llms.txt) | Live AIS vessel traffic, crossings and oil flow through the Strait of Hormuz | none | Yes | ✅ 📦 |
+| [Strong Tower Consulting Freight API](https://strongtoweronline.com/openapi.json) | Free zero-auth OpenAPI 3.1 freight engineering API & MCP server (USDOT/MC safety, carrier fraud audit, Class 7/8 VIN recalls, EIA diesel FSC, ANSI X12 EDI, LTL density) | none | Yes | ✅ |
 | [Swiss Public Transport](https://transport.opendata.ch/) | Swiss public transport API | none | Yes | ✅ |
 | [Tankerkoenig](https://creativecommons.tankerkoenig.de/swagger/) | German realtime gas/diesel prices | apiKey | Yes | ✅ |
 | [The Dwell](https://the-dwell.com/api) | US port congestion: vessels waiting, container and rail dwell, port volumes and imports | none | Yes | ✅ |
