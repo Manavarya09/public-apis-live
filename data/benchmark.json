@@ -2,48 +2,48 @@
   "overall": {
     "label": "public-apis-live (merged, deduped)",
     "total": 5708,
-    "up": 4165,
-    "down": 338,
-    "unknown": 1205,
-    "workingRate": 73,
-    "deadRate": 5.9
+    "up": 4150,
+    "down": 346,
+    "unknown": 1212,
+    "workingRate": 72.7,
+    "deadRate": 6.1
   },
   "sources": [
     {
       "label": "APIs.guru",
       "total": 2069,
-      "up": 1242,
-      "down": 178,
-      "unknown": 649,
-      "workingRate": 60,
-      "deadRate": 8.6
+      "up": 1233,
+      "down": 181,
+      "unknown": 655,
+      "workingRate": 59.6,
+      "deadRate": 8.7
     },
     {
       "label": "n0shake/Public-APIs",
       "total": 480,
       "up": 352,
-      "down": 30,
-      "unknown": 98,
+      "down": 28,
+      "unknown": 100,
       "workingRate": 73.3,
-      "deadRate": 6.3
+      "deadRate": 5.8
     },
     {
       "label": "public-api-lists/public-api-lists",
       "total": 837,
-      "up": 693,
-      "down": 27,
-      "unknown": 117,
-      "workingRate": 82.8,
-      "deadRate": 3.2
+      "up": 689,
+      "down": 29,
+      "unknown": 119,
+      "workingRate": 82.3,
+      "deadRate": 3.5
     },
     {
       "label": "public-apis/public-apis",
       "total": 2952,
-      "up": 2403,
-      "down": 118,
-      "unknown": 431,
-      "workingRate": 81.4,
-      "deadRate": 4
+      "up": 2400,
+      "down": 122,
+      "unknown": 430,
+      "workingRate": 81.3,
+      "deadRate": 4.1
     }
   ]
 }
